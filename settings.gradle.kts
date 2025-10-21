@@ -1,4 +1,4 @@
-rootProject.name = "ClashMetaForAndroid"
+rootProject.name = "SubKvps-Android-Client"
 
 include(":app")
 include(":core")

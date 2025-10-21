@@ -35,19 +35,19 @@ subprojects {
         buildFeatures.buildConfig = true
         defaultConfig {
             if (isApp) {
-                applicationId = "com.github.metacubex.clash"
+                applicationId = "com.subkvps.android.client"
             }
 
             project.name.let { name ->
-                namespace = if (name == "app") "com.github.kr328.clash"
-                else "com.github.kr328.clash.$name"
+                namespace = if (name == "app") "com.subkvps.android.client"
+                else "com.subkvps.android.client.$name"
             }
 
             minSdk = 21
             targetSdk = 35
 
-            versionName = "2.11.18"
-            versionCode = 211018
+            versionName = "1.0.0"
+            versionCode = 10000
 
             resValue("string", "release_name", "v$versionName")
             resValue("integer", "release_code", "$versionCode")
